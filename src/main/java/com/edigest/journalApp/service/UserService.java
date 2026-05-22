@@ -35,9 +35,7 @@ private static final PasswordEncoder passwordEncoder = new BCryptPasswordEncoder
         return true;
     } catch (Exception e) {
         log.error("Erorr occurred for {}",user.getUserName(),e);
-        log.error("I m Batman");
-        log.debug("I m Batman");
-        log.warn("I m Batman");
+
         return false;
     }
 
