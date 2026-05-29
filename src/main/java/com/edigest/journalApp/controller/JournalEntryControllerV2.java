@@ -56,7 +56,7 @@ public class JournalEntryControllerV2 {
         }
     }
 
-    @GetMapping("id/{myId}")
+    @GetMapping("/id/{myId}")
     public ResponseEntity<?> getJournalEntryById(@PathVariable ObjectId myId){
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
         String userName = authentication.getName();
@@ -74,7 +74,7 @@ public class JournalEntryControllerV2 {
 
 
 
-    @DeleteMapping ("id/{myId}")
+    @DeleteMapping ("/id/{myId}")
     public ResponseEntity<?> deleteJournalEntryById(@PathVariable ObjectId myId){
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
         String userName = authentication.getName();
@@ -87,7 +87,7 @@ public class JournalEntryControllerV2 {
     }
 
 
-    @PutMapping("id/{myId}")
+    @PutMapping("/id/{myId}")
     public ResponseEntity<?> updateJournalEntryById(@PathVariable ObjectId myId, @RequestBody JournalEntry newEntry)
     {
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();

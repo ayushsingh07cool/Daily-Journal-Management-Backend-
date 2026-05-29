@@ -35,7 +35,6 @@ private static final PasswordEncoder passwordEncoder = new BCryptPasswordEncoder
         return true;
     } catch (Exception e) {
         log.error("Erorr occurred for {}",user.getUserName(),e);
-
         return false;
     }
 
@@ -62,7 +61,7 @@ private static final PasswordEncoder passwordEncoder = new BCryptPasswordEncoder
     }
 
     public User findByuserName(String userName){
-        return userRepository.findByuserName(userName);
+        return userRepository.findByUserName(userName);
     }
 
     public void saveAdmin(User user) {
