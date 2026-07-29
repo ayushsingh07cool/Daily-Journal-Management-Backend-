@@ -37,8 +37,6 @@ private static final PasswordEncoder passwordEncoder = new BCryptPasswordEncoder
         log.error("Erorr occurred for {}",user.getUserName(),e);
         return false;
     }
-
-
     }
 
     public void saveUser(User user){

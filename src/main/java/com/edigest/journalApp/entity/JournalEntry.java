@@ -2,13 +2,15 @@ package com.edigest.journalApp.entity;
 
 
 import com.edigest.journalApp.enums.Sentiment;
+import com.fasterxml.jackson.databind.annotation.JsonSerialize;
+import com.fasterxml.jackson.databind.ser.std.ToStringSerializer;
 import lombok.*;
 import org.bson.types.ObjectId;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.time.LocalDateTime;
-import java.util.Date;
+
 
 @Document(collection = "journal_entries")
 @Data
@@ -16,6 +18,7 @@ import java.util.Date;
 public class JournalEntry {
 
     @Id
+    @JsonSerialize(using = ToStringSerializer.class)
     private ObjectId id;
     @NonNull
     private String title;
